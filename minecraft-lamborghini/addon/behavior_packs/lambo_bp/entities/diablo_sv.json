@@ -1,0 +1,98 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "lambo:diablo_sv",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+
+    "components": {
+      "minecraft:type_family": {
+        "family": ["lambo", "vehicle", "inanimate"]
+      },
+
+      "minecraft:collision_box": { "width": 2.2, "height": 1.2 },
+      "minecraft:health": { "value": 80, "max": 80 },
+      "minecraft:knockback_resistance": { "value": 1.0 },
+      "minecraft:physics": {},
+      "minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": true },
+      "minecraft:persistent": {},
+      "minecraft:nameable": {},
+      "minecraft:scale": { "value": 1.0 },
+
+      "minecraft:movement": { "value": 0.38 },
+      "minecraft:movement.basic": {},
+      "minecraft:navigation.walk": {
+        "can_path_over_water": false,
+        "avoid_water": true,
+        "avoid_damage_blocks": true
+      },
+      "minecraft:jump.static": { "jump_power": 0.42 },
+
+      "minecraft:ambient_sound_interval": {
+        "value": 2.0,
+        "range": 2.0,
+        "event_name": "ambient"
+      },
+
+      "minecraft:rideable": {
+        "seat_count": 2,
+        "controlling_seat": 0,
+        "crouching_skip_interact": true,
+        "pull_in_entities": false,
+        "interact_text": "action.interact.ride.lambo",
+        "family_types": ["player"],
+        "seats": [
+          { "position": [0.4, 0.62, -0.2], "lock_rider_rotation": 181, "min_rider_count": 0, "max_rider_count": 2 },
+          { "position": [-0.4, 0.62, -0.2], "lock_rider_rotation": 181, "min_rider_count": 0, "max_rider_count": 2 }
+        ]
+      },
+      "minecraft:input_ground_controlled": {},
+      "minecraft:behavior.controlled_by_player": {
+        "priority": 0,
+        "mount_speed_multiplier": 1.45
+      },
+      "minecraft:behavior.float": { "priority": 1 },
+
+      "minecraft:boostable": {
+        "speed_multiplier": 2.35,
+        "duration": 4.0,
+        "boost_items": [
+          {
+            "item": "lambo:nitro_canister",
+            "damage": 1,
+            "replace_item": "minecraft:glass_bottle"
+          }
+        ]
+      },
+
+      "minecraft:healable": {
+        "force_use": true,
+        "items": [
+          { "item": "iron_ingot", "heal_amount": 10 },
+          { "item": "iron_block", "heal_amount": 80 }
+        ]
+      },
+
+      "minecraft:breathable": {
+        "total_supply": 15,
+        "suffocate_time": -1,
+        "breathes_air": true,
+        "breathes_water": true
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          { "cause": "fall", "deals_damage": false },
+          { "cause": "drowning", "deals_damage": false },
+          { "cause": "suffocation", "deals_damage": false }
+        ]
+      },
+
+      "minecraft:loot": { "table": "loot_tables/entities/diablo_sv.json" },
+
+      "minecraft:conditional_bandwidth_optimization": {}
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "pack.name",
+    "description": "pack.description",
+    "uuid": "6bce4216-a3cb-4664-927c-1005e87c4bb0",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "a218963b-2b57-40ec-934b-9b1a022b0206",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "f24f48ab-f9b8-4e05-a8d0-ebcfe557c510",
+      "version": [1, 0, 0]
+    }
+  ],
+  "metadata": {
+    "authors": ["thebakermark"],
+    "license": "MIT",
+    "product_type": "addon"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "lambo_rp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "nitro_canister": {
+      "textures": "textures/items/nitro_canister"
+    }
+  }
+}

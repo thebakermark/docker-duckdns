@@ -1,0 +1,19 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "lambo:nitro_canister" },
+    "tags": ["crafting_table"],
+    "pattern": [
+      " R ",
+      "BGB",
+      " I "
+    ],
+    "key": {
+      "R": { "item": "minecraft:redstone" },
+      "B": { "item": "minecraft:blaze_powder" },
+      "G": { "item": "minecraft:glass_bottle" },
+      "I": { "item": "minecraft:iron_ingot" }
+    },
+    "result": { "item": "lambo:nitro_canister", "count": 1 }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "entity_sounds": {
+    "entities": {
+      "lambo:diablo_sv": {
+        "volume": 0.6,
+        "pitch": [0.75, 0.9],
+        "events": {
+          "ambient": "lambo.engine.idle"
+        }
+      }
+    }
+  }
+}

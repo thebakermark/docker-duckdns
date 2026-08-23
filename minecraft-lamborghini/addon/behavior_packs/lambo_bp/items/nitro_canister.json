@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "lambo:nitro_canister",
+      "menu_category": { "category": "equipment" }
+    },
+    "components": {
+      "minecraft:icon": "nitro_canister",
+      "minecraft:max_stack_size": 1,
+      "minecraft:durability": { "max_durability": 8 },
+      "minecraft:hand_equipped": true,
+      "minecraft:glint": true,
+      "minecraft:display_name": { "value": "item.lambo:nitro_canister" }
+    }
+  }
+}

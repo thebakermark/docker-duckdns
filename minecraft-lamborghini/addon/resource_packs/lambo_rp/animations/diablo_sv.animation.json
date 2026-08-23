@@ -1,0 +1,31 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.diablo_sv.wheels": {
+      "loop": true,
+      "bones": {
+        "wheel_front_left":  { "rotation": [ "-query.modified_distance_moved * 42", 0, 0 ] },
+        "wheel_front_right": { "rotation": [ "-query.modified_distance_moved * 42", 0, 0 ] },
+        "wheel_rear_left":   { "rotation": [ "-query.modified_distance_moved * 40", 0, 0 ] },
+        "wheel_rear_right":  { "rotation": [ "-query.modified_distance_moved * 40", 0, 0 ] }
+      }
+    },
+    "animation.diablo_sv.suspension": {
+      "loop": true,
+      "bones": {
+        "body": {
+          "rotation": [
+            "math.clamp(-query.modified_move_speed * 6.0, -4.0, 4.0)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "math.sin(query.life_time * 260) * math.clamp(query.modified_move_speed * 0.35, 0.0, 0.35)",
+            0
+          ]
+        }
+      }
+    }
+  }
+}
