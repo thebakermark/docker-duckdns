@@ -1,0 +1,10 @@
+pack.name=Yellow '98 Lamborghini
+pack.description=A drivable, wheel-spinning 1998 Lamborghini Diablo SV in Lamborghini yellow.
+
+entity.lambo:diablo_sv.name=1998 Lamborghini Diablo SV
+item.spawn_egg.entity.lambo:diablo_sv.name=Spawn 1998 Lamborghini Diablo SV
+item.lambo:nitro_canister=Nitro Canister
+item.lambo:nitro_canister.name=Nitro Canister
+
+action.interact.ride.lambo=Get in
+action.hint.exit.lambo:diablo_sv=Sneak to get out

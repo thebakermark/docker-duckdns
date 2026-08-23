@@ -1,0 +1,13 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "lambo.engine.idle": {
+      "category": "neutral",
+      "min_distance": 2.0,
+      "max_distance": 24.0,
+      "sounds": [
+        { "name": "sounds/minecart/base", "volume": 0.45, "pitch": [0.7, 0.85], "stream": false }
+      ]
+    }
+  }
+}

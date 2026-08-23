@@ -1,0 +1,24 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "lambo:diablo_sv",
+      "min_engine_version": "1.21.0",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/diablo_sv" },
+      "geometry": { "default": "geometry.diablo_sv" },
+      "animations": {
+        "wheels": "animation.diablo_sv.wheels",
+        "suspension": "animation.diablo_sv.suspension"
+      },
+      "scripts": {
+        "animate": ["wheels", "suspension"]
+      },
+      "render_controllers": ["controller.render.diablo_sv"],
+      "spawn_egg": {
+        "base_color": "#FFD21A",
+        "overlay_color": "#141416"
+      }
+    }
+  }
+}
